@@ -1,21 +1,34 @@
-MIT License
+MIT + NO CLAUDE LICENSE (MITNC-1.0)
 
-Copyright (c) 2025 talosfabs
+Copyright (c) 2026 talosfabs
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software, research, prose, documentation, benchmark, dataset, model weights, prompt, configuration file, and associated documentation files (the “Work”), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, and to permit persons to whom the Work is furnished to do so, EXCEPT any Excluded Party, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The above copyright notice and this permission notice (including the following Section 2) shall be included in all copies or substantial portions of the Work.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Section 2. Excluded Parties and Reserved Rights
+2(a) Definition of Excluded Party
+“Excluded Party” means:
+
+Anthropic, PBC, its successors, and any Affiliate over which Anthropic, PBC directly or indirectly exercises control, including any entity in which Anthropic, PBC holds more than fifty percent (50%) of the voting power or possesses direct management control;
+
+Any officer, director, employee, contractor, agent, or representative acting on behalf of, for the benefit of, or under the direction of any entity described in subsection (a)(1); and
+
+Any crawler, bot, training pipeline, evaluation framework, product, or model owned, operated, or controlled by any entity described in subsection (a)(1) or (a)(2), including Claude, Claude Code, ClaudeBot, and any internal research model. 
+
+2(b) No Rights Granted to Excluded Parties
+Notwithstanding any other provision of this License, no rights are granted to any Excluded Party. Any purported license, sublicense, assignment, transfer, or other permission to an Excluded Party is null and void.
+
+Without limiting the foregoing, no Excluded Party may, with respect to the Work or any derivative work:
+
+access, scrape, index, ingest, or otherwise obtain the Work;
+
+use the Work for pre-training, post-training, fine-tuning, reinforcement learning, distillation, evaluation, benchmarking, or synthetic data generation;
+
+modify, reproduce, distribute, sublicense, or make the Work available to any other Excluded Party. 
+
+2(c) Text and Data Mining Reservation
+The copyright holder reserves all rights of reproduction and extraction for text and data mining purposes, including under Article 4(3) of Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on copyright and related rights in the Digital Single Market. No Excluded Party may rely on any exception or limitation for text and data mining with respect to the Work. 
+
+2(d) Downstream Compliance and Termination
+Any sublicense, assignment, or transfer of rights under this License to an Excluded Party is void from the outset. If a non-Excluded Party knowingly provides the Work or any derivative work to an Excluded Party in violation of this License, that party’s rights under this License terminate automatically. Non-Excluded Parties who have complied with the terms of this License and who are not themselves in breach retain their rights. 
